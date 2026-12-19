@@ -103,15 +103,15 @@
   {/if}
 
   {#if $immersive}
-    <button class="exit-immersive glass" type="button" onclick={() => immersive.set(false)}
-      >Show interface <kbd>F</kbd></button
-    >
+    <button class="exit-immersive glass" type="button" onclick={() => immersive.set(false)}>
+      Show interface <kbd>F</kbd>
+    </button>
   {:else}
     <header class="topbar">
       <div class="lead">
-        <a class="brand" href="/" aria-label="Stargazer home"
-          ><Brand size={20} wordmark={!compact.current} /></a
-        >
+        <a class="brand" href="/" aria-label="Stargazer home">
+          <Brand size={20} wordmark={!compact.current} />
+        </a>
         <Breadcrumbs />
       </div>
       <div class="trail">

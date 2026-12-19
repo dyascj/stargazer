@@ -20,9 +20,9 @@
   <nav class="container" aria-label="Primary">
     <a href="/" class="home" aria-label="Stargazer home"><Brand size={22} /></a>
     <div class="links">
-      <a class="link" href="https://github.com/dyascj/stargazer" target="_blank" rel="noreferrer"
-        >GitHub</a
-      >
+      <a class="link" href="https://github.com/dyascj/stargazer" target="_blank" rel="noreferrer">
+        GitHub
+      </a>
       <a class="btn btn-primary launch" href="/app">Launch explorer</a>
     </div>
   </nav>

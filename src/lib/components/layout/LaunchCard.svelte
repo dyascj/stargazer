@@ -33,9 +33,9 @@
   <header>
     <h2><BlurText text={title} /></h2>
     <p class="subtitle rise">{[vehicle, launch.provider].filter(Boolean).join(' · ')}</p>
-    <button class="icon-btn close" type="button" aria-label="Close launch" onclick={closeInfoPanel}
-      ><Icon name="close" size={18} /></button
-    >
+    <button class="icon-btn close" type="button" aria-label="Close launch" onclick={closeInfoPanel}>
+      <Icon name="close" size={18} />
+    </button>
   </header>
 
   <dl class="stats">
@@ -48,8 +48,9 @@
       <dd class="tabular">
         {liftoff.toLocaleDateString(undefined, { month: 'short', day: 'numeric' })}<span
           class="unit"
-          >{liftoff.toLocaleTimeString(undefined, { hour: 'numeric', minute: '2-digit' })}</span
         >
+          {liftoff.toLocaleTimeString(undefined, { hour: 'numeric', minute: '2-digit' })}
+        </span>
       </dd>
     </div>
   </dl>
@@ -96,16 +97,18 @@
         class="btn"
         href="https://www.google.com/maps?q={launch.site.latitude},{launch.site.longitude}"
         target="_blank"
-        rel="noreferrer">Pad on a map <Icon name="external" size={14} /></a
+        rel="noreferrer"
       >
+        Pad on a map <Icon name="external" size={14} />
+      </a>
     {/if}
   </div>
 
   <p class="source rise" style:--i="7">
     Schedules change often.
-    <a href="https://thespacedevs.com/llapi" target="_blank" rel="noreferrer"
-      >Launch Library 2 <Icon name="external" size={12} /></a
-    >
+    <a href="https://thespacedevs.com/llapi" target="_blank" rel="noreferrer">
+      Launch Library 2 <Icon name="external" size={12} />
+    </a>
   </p>
 </article>
 

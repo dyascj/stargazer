@@ -69,9 +69,14 @@
   <header>
     <h2><BlurText text={object.name} /></h2>
     {#if object.metadata.subtitle}<p class="subtitle rise">{object.metadata.subtitle}</p>{/if}
-    <button class="icon-btn close" type="button" aria-label="Close details" onclick={closeInfoPanel}
-      ><Icon name="close" size={18} /></button
+    <button
+      class="icon-btn close"
+      type="button"
+      aria-label="Close details"
+      onclick={closeInfoPanel}
     >
+      <Icon name="close" size={18} />
+    </button>
   </header>
 
   {#if stats.length}
@@ -107,14 +112,14 @@
   {#if isPlanetBody(object) || passTle}
     <div class="actions rise" style:--i="4">
       {#if isPlanetBody(object)}
-        <button class="btn" type="button" onclick={() => compareOpen.set(true)}
-          ><Icon name="compare" size={18} /> Compare sizes</button
-        >
+        <button class="btn" type="button" onclick={() => compareOpen.set(true)}>
+          <Icon name="compare" size={18} /> Compare sizes
+        </button>
       {/if}
       {#if passTle}
-        <a class="btn" href="https://www.nasa.gov/live/" target="_blank" rel="noreferrer"
-          >Watch NASA live <Icon name="external" size={14} /></a
-        >
+        <a class="btn" href="https://www.nasa.gov/live/" target="_blank" rel="noreferrer">
+          Watch NASA live <Icon name="external" size={14} />
+        </a>
       {/if}
     </div>
   {/if}
@@ -124,9 +129,9 @@
       <h3>{nearbyLabel}</h3>
       <div class="chips">
         {#each nearby as body (body.id)}
-          <button type="button" class="chip" onclick={() => selectBody(body.id)}
-            ><BodyGlyph {body} size={10} />{body.name}</button
-          >
+          <button type="button" class="chip" onclick={() => selectBody(body.id)}>
+            <BodyGlyph {body} size={10} />{body.name}
+          </button>
         {/each}
       </div>
     </section>
@@ -190,9 +195,10 @@
           <ul class="sources">
             {#each sources as source (source.url)}
               <li>
-                <a href={source.url} target="_blank" rel="noreferrer"
-                  >{source.name} <Icon name="external" size={12} /></a
-                >
+                <a href={source.url} target="_blank" rel="noreferrer">
+                  {source.name}
+                  <Icon name="external" size={12} />
+                </a>
               </li>
             {/each}
           </ul>
