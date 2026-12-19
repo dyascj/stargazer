@@ -1,5 +1,5 @@
 import { expect, test } from '@playwright/test';
-import { details, isPhone, isTouch, openExplorer, searchButton, swipe } from './helpers';
+import { details, isPhone, isTouch, openExplorer, searchButton, settled, swipe } from './helpers';
 
 test.describe('touch devices', () => {
   test.beforeEach(() => test.skip(!isTouch(), 'touch devices only'));
@@ -96,9 +96,7 @@ test.describe('phone bottom sheet', () => {
     if (browserName === 'chromium') {
       // A real finger swipe scrolls the row and leaves the sheet where it was. Measure once the
       // sheet has finished rising to half height, not partway through its 420ms slide.
-      await sheet.evaluate((element) =>
-        Promise.all(element.getAnimations().map((animation) => animation.finished))
-      );
+      await settled(sheet);
       const top = (await sheet.boundingBox())!.y;
       await page.evaluate(() => {
         const moves: boolean[] = [];
@@ -121,6 +119,8 @@ test.describe('phone bottom sheet', () => {
     test.skip(browserName !== 'chromium', 'needs synthesized touch');
     await openExplorer(page, '?body=venus');
     const sheet = details(page, 'Venus');
+    // Measure once the sheet has slid in, not partway through.
+    await settled(sheet);
     const top = (await sheet.boundingBox())!.y;
     // iOS scrolls the page with any touchmove the sheet leaves uncancelled.
     await page.evaluate(() => {
