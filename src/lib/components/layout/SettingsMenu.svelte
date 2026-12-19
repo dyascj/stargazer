@@ -85,8 +85,10 @@
   popovertarget="settings-menu"
   aria-label="View settings"
   data-tip="View settings"
-  data-tip-align="end"><Icon name="sliders" /></button
+  data-tip-align="end"
 >
+  <Icon name="sliders" />
+</button>
 
 <div
   id="settings-menu"
@@ -132,17 +134,19 @@
         type="button"
         aria-label="Back to settings"
         data-autofocus
-        onclick={() => showView('main')}><Icon name="chevron-left" /></button
+        onclick={() => showView('main')}
       >
+        <Icon name="chevron-left" />
+      </button>
       <h2>Controls and shortcuts</h2>
     </div>
     <section class="group" aria-label="Gestures">
       {#each gestures as [action, pointer, touch] (action)}
         <div class="row static">
           <span>{action}</span>
-          <span class="hint"
-            ><span class="pointer">{pointer}</span><span class="touch">{touch}</span></span
-          >
+          <span class="hint">
+            <span class="pointer">{pointer}</span><span class="touch">{touch}</span>
+          </span>
         </div>
       {/each}
     </section>
@@ -150,9 +154,9 @@
       {#each shortcuts as [action, keys] (action)}
         <div class="row static">
           <span>{action}</span>
-          <span class="keycaps"
-            >{#each keys as key (key)}<kbd>{key}</kbd>{/each}</span
-          >
+          <span class="keycaps">
+            {#each keys as key (key)}<kbd>{key}</kbd>{/each}
+          </span>
         </div>
       {/each}
     </section>

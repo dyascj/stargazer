@@ -81,19 +81,19 @@
         <strong>{formatNumber(Math.floor(traveled))} km</strong>.
       </p>
     {/if}
-    <a class="visit" href="/app?body=iss" data-reveal use:reveal style:--d="220ms"
-      >Track the ISS
-      <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"
-        ><path
+    <a class="visit" href="/app?body=iss" data-reveal use:reveal style:--d="220ms">
+      Track the ISS
+      <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
+        <path
           d="M3 8h9m-4-4 4 4-4 4"
           fill="none"
           stroke="currentColor"
           stroke-width="1.6"
           stroke-linecap="round"
           stroke-linejoin="round"
-        /></svg
-      ></a
-    >
+        />
+      </svg>
+    </a>
   </div>
 
   <figure class="diagram">

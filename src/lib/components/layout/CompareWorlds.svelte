@@ -47,9 +47,14 @@
 >
   <header>
     <h2 id="compare-title">Compare sizes</h2>
-    <button class="icon-btn" type="button" aria-label="Close" onclick={() => compareOpen.set(false)}
-      ><Icon name="close" /></button
+    <button
+      class="icon-btn"
+      type="button"
+      aria-label="Close"
+      onclick={() => compareOpen.set(false)}
     >
+      <Icon name="close" />
+    </button>
   </header>
 
   <div class="pickers">

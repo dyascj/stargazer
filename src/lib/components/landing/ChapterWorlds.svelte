@@ -149,8 +149,10 @@
           bind:this={buttons[i]}
           aria-pressed={i === index}
           tabindex={i === index ? 0 : -1}
-          onclick={() => select(i)}>{item.name}</button
+          onclick={() => select(i)}
         >
+          {item.name}
+        </button>
       {/each}
     </div>
 
@@ -178,16 +180,16 @@
         </dl>
         <a class="visit" href="/app?body={world.id}">
           Visit {world.name}
-          <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"
-            ><path
+          <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
+            <path
               d="M3 8h9m-4-4 4 4-4 4"
               fill="none"
               stroke="currentColor"
               stroke-width="1.6"
               stroke-linecap="round"
               stroke-linejoin="round"
-            /></svg
-          >
+            />
+          </svg>
         </a>
       </div>
     {/key}

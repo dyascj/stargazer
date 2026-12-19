@@ -72,20 +72,20 @@
             <strong>{day(pass.startUtc)}</strong>
             <span class="tabular">{time(pass.startUtc)}</span>
           </time>
-          <span class="detail tabular"
-            >{Math.round(pass.maxElevationDeg)}° high · {Math.max(
+          <span class="detail tabular">
+            {Math.round(pass.maxElevationDeg)}° high · {Math.max(
               1,
               Math.round(pass.durationSec / 60)
-            )} min</span
-          >
+            )} min
+          </span>
         </li>
       {/each}
     </ol>
   {/if}
   {#if status}<p class="status" aria-live="polite">{status}</p>{/if}
-  <button class="btn" type="button" disabled={busy} onclick={findPasses}
-    >{busy ? 'Finding passes' : ready ? 'Refresh' : 'Find passes near me'}</button
-  >
+  <button class="btn" type="button" disabled={busy} onclick={findPasses}>
+    {busy ? 'Finding passes' : ready ? 'Refresh' : 'Find passes near me'}
+  </button>
   <p class="fine-print">
     Up to 5 days ahead in local time. Weather, terrain, and brightness affect what you see.
   </p>

@@ -15,13 +15,13 @@
   });
 </script>
 
-<span class="visually-hidden">{text}</span><span aria-hidden="true"
-  >{#each words as word, index}{#if index}{' '}{/if}<span class="word"
-      >{#each word as { letter, start }}<span class="letter" style:animation-delay="{start}ms"
-          >{letter}</span
-        >{/each}</span
-    >{/each}</span
->
+<span class="visually-hidden">{text}</span><span aria-hidden="true">
+  {#each words as word, index}{#if index}{' '}{/if}<span class="word">
+      {#each word as { letter, start }}<span class="letter" style:animation-delay="{start}ms">
+          {letter}
+        </span>{/each}
+    </span>{/each}
+</span>
 
 <style>
   .word {

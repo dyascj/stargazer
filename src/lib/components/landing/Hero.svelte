@@ -76,16 +76,16 @@
     <div class="actions">
       <a class="btn btn-primary cta" href="/app" use:magnetic>
         Launch explorer
-        <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"
-          ><path
+        <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
+          <path
             d="M3 8h9m-4-4 4 4-4 4"
             fill="none"
             stroke="currentColor"
             stroke-width="1.6"
             stroke-linecap="round"
             stroke-linejoin="round"
-          /></svg
-        >
+          />
+        </svg>
       </a>
       <a
         class="btn ghost"

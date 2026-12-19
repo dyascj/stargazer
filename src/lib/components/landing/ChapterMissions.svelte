@@ -90,8 +90,9 @@
       <div class="ruler">
         <div class="axis"></div>
         {#each ticks as tick, i (tick.name)}
-          <span class="tick" class:low={i % 2} style:left="{tick.x}%"><span>{tick.name}</span></span
-          >
+          <span class="tick" class:low={i % 2} style:left="{tick.x}%">
+            <span>{tick.name}</span>
+          </span>
         {/each}
         {#each dots as dot, i (dot.id)}
           <a
@@ -121,9 +122,9 @@
           <span class="sheen" aria-hidden="true"></span>
           <span class="name">{craft.name}</span>
           <span class="subtitle">{craft.subtitle}</span>
-          <span class="figure"
-            >{craft.au < 10 ? craft.au.toFixed(2) : craft.au.toFixed(1)}<small>AU</small></span
-          >
+          <span class="figure">
+            {craft.au < 10 ? craft.au.toFixed(2) : craft.au.toFixed(1)}<small>AU</small>
+          </span>
           <span class="light">Light from the Sun: {formatLightTime(craft.au)}</span>
         </a>
       </li>

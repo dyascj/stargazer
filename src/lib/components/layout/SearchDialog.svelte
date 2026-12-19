@@ -142,8 +142,10 @@
         onclick={() => {
           setQuery('');
           input.focus();
-        }}><Icon name="close" size={16} /></button
+        }}
       >
+        <Icon name="close" size={16} />
+      </button>
     {/if}
     <button class="cancel" type="button" onclick={() => (open = false)}>Cancel</button>
   </div>
@@ -194,9 +196,9 @@
                 aria-selected={index === active}
                 onpointermove={(event) => event.pointerType === 'mouse' && (active = index)}
                 onclick={() => choose(body, index)}
-                ><BodyGlyph {body} size={body.id === 'sun' ? 26 : 22} /><span>{body.name}</span
-                ></button
               >
+                <BodyGlyph {body} size={body.id === 'sun' ? 26 : 22} /><span>{body.name}</span>
+              </button>
             {/each}
           </div>
         </div>

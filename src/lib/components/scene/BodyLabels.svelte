@@ -51,8 +51,10 @@
       class:major={major.has(body.type)}
       class:selected={$selection === body.id}
       tabindex="-1"
-      onclick={() => selectBody(body.id)}>{body.name}</button
+      onclick={() => selectBody(body.id)}
     >
+      {body.name}
+    </button>
   {/each}
 </div>
 

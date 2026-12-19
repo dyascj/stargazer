@@ -33,8 +33,10 @@
   stroke-width="1.6"
   stroke-linecap="round"
   stroke-linejoin="round"
-  aria-hidden="true">{@html PATHS[name]}</svg
+  aria-hidden="true"
 >
+  {@html PATHS[name]}
+</svg>
 
 <style>
   svg {

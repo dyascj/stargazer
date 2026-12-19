@@ -17,13 +17,13 @@
   <ol>
     <li>
       {#if overview}
-        <span class="crumb current" aria-current="location"
-          ><span class="text">Solar system</span></span
-        >
+        <span class="crumb current" aria-current="location">
+          <span class="text">Solar system</span>
+        </span>
       {:else}
-        <button class="crumb" type="button" onclick={() => selectBody(SOLAR_SYSTEM_VIEW)}
-          ><span class="text">Solar system</span></button
-        >
+        <button class="crumb" type="button" onclick={() => selectBody(SOLAR_SYSTEM_VIEW)}>
+          <span class="text">Solar system</span>
+        </button>
       {/if}
     </li>
     {#each chain as body, index (body.id)}
@@ -37,15 +37,16 @@
             aria-current="location"
             disabled={$infoPanelOpen}
             onclick={openInfoPanel}
-            ><span class="text">{body.name}</span>{#if !$infoPanelOpen}<Icon
+          >
+            <span class="text">{body.name}</span>{#if !$infoPanelOpen}<Icon
                 name="info"
                 size={14}
-              />{/if}</button
-          >
+              />{/if}
+          </button>
         {:else}
-          <button class="crumb" type="button" onclick={() => selectBody(body.id)}
-            ><span class="text">{body.name}</span></button
-          >
+          <button class="crumb" type="button" onclick={() => selectBody(body.id)}>
+            <span class="text">{body.name}</span>
+          </button>
         {/if}
       </li>
     {/each}
