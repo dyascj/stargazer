@@ -63,6 +63,12 @@ export async function openExplorer(page: Page, search = '') {
 export const searchButton = (page: Page) =>
   page.getByRole('button', { name: 'Search planets, moons, spacecraft' });
 
+/** Waits for an element's own animations, like the details sheet sliding to a new height. */
+export const settled = (locator: Locator) =>
+  locator.evaluate((element) =>
+    Promise.all(element.getAnimations().map((animation) => animation.finished))
+  );
+
 /** The details panel: a bottom sheet on phones, a card elsewhere. Launches label theirs "launch". */
 export const details = (page: Page, name: string, kind: 'details' | 'launch' = 'details') =>
   page.getByLabel(`${name} ${kind}`, { exact: true });
