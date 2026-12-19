@@ -10,9 +10,9 @@
     Vector3,
     type PerspectiveCamera
   } from 'three';
-  import { EARTH_RADIUS } from '$lib/scene-config';
-  import { simTime } from '$stores/simTime';
-  import { geographicToEarthLocal, geographicToInertialDirection } from '$utils/earth';
+  import { EARTH_RADIUS } from '#lib/scene-config.ts';
+  import { simTime } from '#lib/stores/simTime.ts';
+  import { geographicToEarthLocal, geographicToInertialDirection } from '#lib/utils/earth.ts';
   import { positionOf } from './bodyState';
   import { lens } from './overlay';
 

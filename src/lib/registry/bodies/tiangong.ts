@@ -1,5 +1,5 @@
-import { tiangong } from '$stores/tiangong';
-import { ecfKmToInertialOffset } from '$utils/earth';
+import { tiangong } from '#lib/stores/tiangong.ts';
+import { ecfKmToInertialOffset } from '#lib/utils/earth.ts';
 import type { TrackedObject } from '../types';
 
 /** Tiangong space station: CelesTrak elements propagated with SGP4, like the ISS. */

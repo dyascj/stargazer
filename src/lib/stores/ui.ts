@@ -1,5 +1,5 @@
 import { derived, get, writable } from 'svelte/store';
-import type { Launch } from '$lib/launches';
+import type { Launch } from '#lib/launches.ts';
 import { selection, SOLAR_SYSTEM_VIEW } from './selection';
 
 /** Search dialog visibility. */

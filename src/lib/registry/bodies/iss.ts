@@ -1,5 +1,5 @@
-import { iss } from '$stores/iss';
-import { ecfKmToInertialOffset } from '$utils/earth';
+import { iss } from '#lib/stores/iss.ts';
+import { ecfKmToInertialOffset } from '#lib/utils/earth.ts';
 import type { TrackedObject } from '../types';
 
 /**

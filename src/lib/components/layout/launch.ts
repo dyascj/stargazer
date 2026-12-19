@@ -1,4 +1,4 @@
-import type { Launch } from '$lib/launches';
+import type { Launch } from '#lib/launches.ts';
 
 /** Launch Library names read "Vehicle | Mission"; the card leads with the mission. */
 export function launchTitle(launch: Launch): { title: string; vehicle: string | undefined } {

@@ -1,11 +1,11 @@
 <script lang="ts">
   import { tick } from 'svelte';
-  import type { TrackedObject } from '$lib/registry/types';
-  import { selectBody } from '$stores/ui';
-  import BodyGlyph from '$components/ui/BodyGlyph.svelte';
-  import Icon from '$components/ui/Icon.svelte';
-  import Segmented from '$components/ui/Segmented.svelte';
-  import { setMorphOrigin } from '$components/ui/morph';
+  import type { TrackedObject } from '#lib/registry/types.ts';
+  import { selectBody } from '#lib/stores/ui.ts';
+  import BodyGlyph from '#lib/components/ui/BodyGlyph.svelte';
+  import Icon from '#lib/components/ui/Icon.svelte';
+  import Segmented from '#lib/components/ui/Segmented.svelte';
+  import { setMorphOrigin } from '#lib/components/ui/morph.ts';
   import LaunchList from './LaunchList.svelte';
   import { SHORTCUTS, SHORTCUT_GROUPS, TYPE_LABELS, searchBodies } from './search';
 

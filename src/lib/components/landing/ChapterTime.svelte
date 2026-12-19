@@ -1,7 +1,7 @@
 <script lang="ts">
-  import type { OrbitalElementsWithRates } from '$utils/helio';
+  import type { OrbitalElementsWithRates } from '#lib/utils/helio.ts';
   import { prefersReducedMotion } from 'svelte/motion';
-  import { easeInOutCubic } from '$utils/easing';
+  import { easeInOutCubic } from '#lib/utils/easing.ts';
   import OrbitMap from './OrbitMap.svelte';
   import { inView, reveal } from './motion';
 

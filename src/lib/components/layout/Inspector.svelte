@@ -1,17 +1,17 @@
 <script lang="ts">
   import { Vector3 } from 'three';
-  import { selection } from '$stores/selection';
-  import { getById, getChildren, getWorldPosition } from '$lib/registry/registry';
-  import { isPlanetBody, type TrackedObject } from '$lib/registry/types';
-  import { displayTime, isLive, setSimRate, setSimTime } from '$stores/simTime';
-  import { closeInfoPanel, compareOpen, selectBody } from '$stores/ui';
-  import { getLunarState } from '$utils/moon';
-  import { iss, issTle } from '$stores/iss';
-  import { tiangong, tiangongTle } from '$stores/tiangong';
-  import { getCuratedSatelliteStore } from '$lib/registry/bodies/satellites';
-  import BlurText from '$components/ui/BlurText.svelte';
-  import BodyGlyph from '$components/ui/BodyGlyph.svelte';
-  import Icon from '$components/ui/Icon.svelte';
+  import { selection } from '#lib/stores/selection.ts';
+  import { getById, getChildren, getWorldPosition } from '#lib/registry/registry.ts';
+  import { isPlanetBody, type TrackedObject } from '#lib/registry/types.ts';
+  import { displayTime, isLive, setSimRate, setSimTime } from '#lib/stores/simTime.ts';
+  import { closeInfoPanel, compareOpen, selectBody } from '#lib/stores/ui.ts';
+  import { getLunarState } from '#lib/utils/moon.ts';
+  import { iss, issTle } from '#lib/stores/iss.ts';
+  import { tiangong, tiangongTle } from '#lib/stores/tiangong.ts';
+  import { getCuratedSatelliteStore } from '#lib/registry/bodies/satellites.ts';
+  import BlurText from '#lib/components/ui/BlurText.svelte';
+  import BodyGlyph from '#lib/components/ui/BodyGlyph.svelte';
+  import Icon from '#lib/components/ui/Icon.svelte';
   import SatellitePasses from './SatellitePasses.svelte';
   import { accuracyNote, heroStats, statusOf, trackingOf } from './inspector';
 

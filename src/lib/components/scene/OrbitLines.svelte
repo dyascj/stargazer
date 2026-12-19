@@ -9,10 +9,10 @@
     Vector3,
     type PerspectiveCamera
   } from 'three';
-  import { selection } from '$stores/selection';
-  import { simTime } from '$stores/simTime';
-  import { showOrbits, showTrails } from '$stores/ui';
-  import { orbitalPeriodMs, orbitSampleOffsetMs } from '$utils/orbit';
+  import { selection } from '#lib/stores/selection.ts';
+  import { simTime } from '#lib/stores/simTime.ts';
+  import { showOrbits, showTrails } from '#lib/stores/ui.ts';
+  import { orbitalPeriodMs, orbitSampleOffsetMs } from '#lib/utils/orbit.ts';
   import { BODIES, BODY_COUNT, RADII, indexOf, parentOf, positions, valid } from './bodyState';
   import { createLineStrip } from './polyline';
   import { hooks, lens } from './overlay';

@@ -18,6 +18,10 @@ updates:
       # SvelteKit and svelte-check cap TypeScript at 6.
       - dependency-name: typescript
         versions: ['>=7']
+      # 10 deploys with the cf CLI and cloudflare.config.ts instead of Wrangler, which means
+      # changing the Workers Builds deploy command in the Cloudflare dashboard first.
+      - dependency-name: '@sveltejs/adapter-cloudflare'
+        versions: ['>=10']
   - package-ecosystem: github-actions
     directory: /
     schedule:

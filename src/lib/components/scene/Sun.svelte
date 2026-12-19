@@ -8,7 +8,7 @@
     type Mesh,
     type PerspectiveCamera
   } from 'three';
-  import { SUN_RADIUS } from '$lib/scene-config';
+  import { SUN_RADIUS } from '#lib/scene-config.ts';
   import { glowFragment, glowVertex, sunFragment, sunVertex } from './shaders';
   import { lens } from './overlay';
   import { UNIT_SPHERE } from './textures';

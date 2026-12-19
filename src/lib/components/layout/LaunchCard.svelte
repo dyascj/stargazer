@@ -1,9 +1,9 @@
 <script lang="ts">
-  import type { Launch } from '$lib/launches';
-  import { setSimRate, setSimTime } from '$stores/simTime';
-  import { cameraCommand, closeInfoPanel } from '$stores/ui';
-  import BlurText from '$components/ui/BlurText.svelte';
-  import Icon from '$components/ui/Icon.svelte';
+  import type { Launch } from '#lib/launches.ts';
+  import { setSimRate, setSimTime } from '#lib/stores/simTime.ts';
+  import { cameraCommand, closeInfoPanel } from '#lib/stores/ui.ts';
+  import BlurText from '#lib/components/ui/BlurText.svelte';
+  import Icon from '#lib/components/ui/Icon.svelte';
   import { countdown, formatCoordinates, launchTitle, utc, windowOf } from './launch';
 
   let { launch }: { launch: Launch } = $props();

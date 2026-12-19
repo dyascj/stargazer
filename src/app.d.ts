@@ -1,12 +1,4 @@
-/// <reference types="@sveltejs/adapter-cloudflare" />
-import type { KVNamespace } from '@cloudflare/workers-types';
-
-declare global {
-  namespace App {
-    interface Platform {
-      env: { FEEDS?: KVNamespace };
-    }
-  }
+// Bindings from wrangler.jsonc.
+declare module 'cloudflare:workers' {
+  export const env: { FEEDS: import('@cloudflare/workers-types').KVNamespace };
 }
-
-export {};

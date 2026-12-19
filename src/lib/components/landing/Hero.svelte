@@ -1,7 +1,7 @@
 <script lang="ts">
   import { onMount } from 'svelte';
   import { prefersReducedMotion } from 'svelte/motion';
-  import BlurText from '$components/ui/BlurText.svelte';
+  import BlurText from '#lib/components/ui/BlurText.svelte';
   import { compact, magnetic, scrollProgress } from './motion';
 
   let { total }: { total: number } = $props();

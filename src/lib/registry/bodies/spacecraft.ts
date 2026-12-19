@@ -1,6 +1,6 @@
-import { AU_TO_SCENE } from '$lib/scene-config';
-import { computeMoonOffset, type MoonOrbitalElements } from '$utils/moons';
-import { planetSurfaceToInertialOffset } from '$utils/planetSurface';
+import { AU_TO_SCENE } from '#lib/scene-config.ts';
+import { computeMoonOffset, type MoonOrbitalElements } from '#lib/utils/moons.ts';
+import { planetSurfaceToInertialOffset } from '#lib/utils/planetSurface.ts';
 import { getById } from '../registry';
 import type { TrackedObject } from '../types';
 

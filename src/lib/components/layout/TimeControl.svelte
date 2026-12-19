@@ -11,9 +11,9 @@
     RATE_STEPS,
     MIN_SIM_TIME,
     MAX_SIM_TIME
-  } from '$stores/simTime';
-  import Icon from '$components/ui/Icon.svelte';
-  import Segmented from '$components/ui/Segmented.svelte';
+  } from '#lib/stores/simTime.ts';
+  import Icon from '#lib/components/ui/Icon.svelte';
+  import Segmented from '#lib/components/ui/Segmented.svelte';
 
   const SPEED_LABELS = ['Real', '1 min', '1 hr', '1 day', '1 mo', '1 yr'];
   const speeds = RATE_STEPS.map((value, index) => ({ value, label: SPEED_LABELS[index] }));

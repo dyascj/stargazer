@@ -1,8 +1,8 @@
 import { Vector3 } from 'three';
-import { TRACKED_OBJECTS, getById, getWorldPosition } from '$lib/registry/registry';
-import type { ObjectType, TrackedObject } from '$lib/registry/types';
-import { PLANETS } from '$utils/helio';
-import { AU_TO_SCENE } from '$lib/scene-config';
+import { TRACKED_OBJECTS, getById, getWorldPosition } from '#lib/registry/registry.ts';
+import type { ObjectType, TrackedObject } from '#lib/registry/types.ts';
+import { PLANETS } from '#lib/utils/helio.ts';
+import { AU_TO_SCENE } from '#lib/scene-config.ts';
 import type { PageServerLoad } from './$types';
 
 // The landing is static. Everything below is computed from the registry at build

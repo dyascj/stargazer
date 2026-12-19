@@ -1,7 +1,7 @@
 <script lang="ts">
   import { T } from '@threlte/core';
   import { BackSide, Matrix4, Mesh, ShaderMaterial } from 'three';
-  import { GALACTIC_TO_SCENE } from '$utils/frames';
+  import { GALACTIC_TO_SCENE } from '#lib/utils/frames.ts';
   import { loadTexture, UNIT_SPHERE } from './textures';
 
   /**

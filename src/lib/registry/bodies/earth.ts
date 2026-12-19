@@ -1,5 +1,5 @@
-import { EARTH_OBLIQUITY_RAD, EARTH_RADIUS, EARTH_RADIUS_KM } from '$lib/scene-config';
-import { getEarthScenePosition } from '$utils/earth';
+import { EARTH_OBLIQUITY_RAD, EARTH_RADIUS, EARTH_RADIUS_KM } from '#lib/scene-config.ts';
+import { getEarthScenePosition } from '#lib/utils/earth.ts';
 import type { TrackedObject } from '../types';
 
 /**

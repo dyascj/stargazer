@@ -1,5 +1,5 @@
-import { TRACKED_OBJECTS, getById } from '$lib/registry/registry';
-import type { ObjectType, TrackedObject } from '$lib/registry/types';
+import { TRACKED_OBJECTS, getById } from '#lib/registry/registry.ts';
+import type { ObjectType, TrackedObject } from '#lib/registry/types.ts';
 
 export const TYPE_LABELS: Record<ObjectType, string> = {
   star: 'Star',

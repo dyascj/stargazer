@@ -1,5 +1,5 @@
 <script lang="ts">
-  import Brand from '$components/brand/Brand.svelte';
+  import Brand from '#lib/components/brand/Brand.svelte';
 
   // Hides while scrolling down, returns on any upward scroll.
   let hidden = $state(false);

@@ -1,9 +1,9 @@
 <script lang="ts">
   import { T, useTask } from '@threlte/core';
   import { LineBasicMaterial } from 'three';
-  import { simTime } from '$stores/simTime';
-  import type { SatelliteStore } from '$stores/satelliteFactory';
-  import { EARTH_RADIUS, EARTH_RADIUS_KM } from '$lib/scene-config';
+  import { simTime } from '#lib/stores/simTime.ts';
+  import type { SatelliteStore } from '#lib/stores/satelliteFactory.ts';
+  import { EARTH_RADIUS, EARTH_RADIUS_KM } from '#lib/scene-config.ts';
   import { createLineStrip } from './polyline';
 
   /**

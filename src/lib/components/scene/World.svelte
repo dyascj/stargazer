@@ -1,12 +1,12 @@
 <script lang="ts">
   import { T, useTask } from '@threlte/core';
-  import { TRACKED_OBJECTS } from '$lib/registry/registry';
-  import { isPlanetBody } from '$lib/registry/types';
-  import { selection } from '$stores/selection';
-  import { iss } from '$stores/iss';
-  import { tiangong } from '$stores/tiangong';
-  import { advanceSimTime, simTime } from '$stores/simTime';
-  import { activeLaunch, showGrid, showOrbits, showStarLabels, showStars } from '$stores/ui';
+  import { TRACKED_OBJECTS } from '#lib/registry/registry.ts';
+  import { isPlanetBody } from '#lib/registry/types.ts';
+  import { selection } from '#lib/stores/selection.ts';
+  import { iss } from '#lib/stores/iss.ts';
+  import { tiangong } from '#lib/stores/tiangong.ts';
+  import { advanceSimTime, simTime } from '#lib/stores/simTime.ts';
+  import { activeLaunch, showGrid, showOrbits, showStarLabels, showStars } from '#lib/stores/ui.ts';
   import BodyMarkers from './BodyMarkers.svelte';
   import CameraRig from './CameraRig.svelte';
   import CometTail from './CometTail.svelte';

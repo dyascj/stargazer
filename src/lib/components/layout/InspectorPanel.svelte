@@ -1,11 +1,11 @@
 <script lang="ts">
   import { scale } from 'svelte/transition';
   import { quintOut } from 'svelte/easing';
-  import { selection } from '$stores/selection';
-  import { activeLaunch, closeInfoPanel } from '$stores/ui';
-  import { getById } from '$lib/registry/registry';
-  import BottomSheet from '$components/ui/BottomSheet.svelte';
-  import { morphFromOrigin } from '$components/ui/morph';
+  import { selection } from '#lib/stores/selection.ts';
+  import { activeLaunch, closeInfoPanel } from '#lib/stores/ui.ts';
+  import { getById } from '#lib/registry/registry.ts';
+  import BottomSheet from '#lib/components/ui/BottomSheet.svelte';
+  import { morphFromOrigin } from '#lib/components/ui/morph.ts';
   import Inspector from './Inspector.svelte';
   import LaunchCard from './LaunchCard.svelte';
   import { launchTitle } from './launch';

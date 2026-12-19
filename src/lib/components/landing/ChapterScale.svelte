@@ -1,5 +1,5 @@
 <script lang="ts">
-  import type { OrbitalElementsWithRates } from '$utils/helio';
+  import type { OrbitalElementsWithRates } from '#lib/utils/helio.ts';
   import OrbitMap from './OrbitMap.svelte';
   import { formatLightTime } from './orbits';
   import { scrollProgress } from './motion';

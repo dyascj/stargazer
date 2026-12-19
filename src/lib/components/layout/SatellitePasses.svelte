@@ -1,8 +1,8 @@
 <script lang="ts">
   import { onDestroy } from 'svelte';
   import type { Readable } from 'svelte/store';
-  import { computePasses, type PassEvent } from '$utils/passes';
-  import type { TleData } from '$stores/satelliteFactory';
+  import { computePasses, type PassEvent } from '#lib/utils/passes.ts';
+  import type { TleData } from '#lib/stores/satelliteFactory.ts';
   let { tleStore }: { tleStore: Readable<TleData | null> } = $props();
   let status = $state('');
   let busy = $state(false);

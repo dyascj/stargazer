@@ -1,6 +1,6 @@
 import { MathUtils, Vector3, type PerspectiveCamera } from 'three';
-import type { ObjectType } from '$lib/registry/types';
-import { createScreenBodies, insideDisc, isOccluded, placeLabels } from '$utils/screenSpace';
+import type { ObjectType } from '#lib/registry/types.ts';
+import { createScreenBodies, insideDisc, isOccluded, placeLabels } from '#lib/utils/screenSpace.ts';
 import { BODIES, BODY_COUNT, RADII, parentOf, positions, valid } from './bodyState';
 
 /**

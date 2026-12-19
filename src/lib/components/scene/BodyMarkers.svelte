@@ -10,9 +10,9 @@
     Points,
     ShaderMaterial
   } from 'three';
-  import type { ObjectType } from '$lib/registry/types';
-  import { selection } from '$stores/selection';
-  import { introComplete } from '$stores/scene';
+  import type { ObjectType } from '#lib/registry/types.ts';
+  import { selection } from '#lib/stores/selection.ts';
+  import { introComplete } from '#lib/stores/scene.ts';
   import { prefersReducedMotion } from 'svelte/motion';
   import { BODIES, BODY_COUNT, indexOf, positions } from './bodyState';
   import { hooks, markerSize, screen, updateOverlay } from './overlay';

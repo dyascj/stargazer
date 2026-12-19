@@ -28,7 +28,7 @@ import {
   ACESFilmicToneMapping,
   DoubleSide
 } from 'three';
-import { easeOutCubic } from '$utils/easing';
+import { easeOutCubic } from '#lib/utils/easing.ts';
 
 const DEG = Math.PI / 180;
 const loader = new TextureLoader();
