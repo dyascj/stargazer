@@ -96,8 +96,10 @@
       aria-checked={index === selected}
       tabindex={index === Math.max(selected, 0) ? 0 : -1}
       bind:this={buttons[index]}
-      onclick={() => onchange(option.value)}>{option.label}</button
+      onclick={() => onchange(option.value)}
     >
+      {option.label}
+    </button>
   {/each}
 </div>
 

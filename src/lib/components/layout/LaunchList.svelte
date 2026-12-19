@@ -50,9 +50,9 @@
               <strong>{launch.name}</strong>
               <span>{launch.provider} · {launch.pad}</span>
             </div>
-            <span class="status" class:go={launch.status.toLowerCase().startsWith('go')}
-              >{launch.status}</span
-            >
+            <span class="status" class:go={launch.status.toLowerCase().startsWith('go')}>
+              {launch.status}
+            </span>
           </button>
         </li>
       {/each}
@@ -64,16 +64,16 @@
     {stale
       ? `Cached schedule from ${new Date(fetchedAt).toUTCString().slice(5, 22)} UTC.`
       : 'Schedules change often.'}
-    <a href="https://thespacedevs.com/llapi" target="_blank" rel="noreferrer"
-      >Launch Library 2 <Icon name="external" size={12} /></a
-    >
+    <a href="https://thespacedevs.com/llapi" target="_blank" rel="noreferrer">
+      Launch Library 2 <Icon name="external" size={12} />
+    </a>
   </p>
 {:catch}
   <div class="state">
     <p>The launch schedule is unavailable right now.</p>
-    <a href="https://thespacedevs.com/llapi" target="_blank" rel="noreferrer"
-      >Visit the data provider <Icon name="external" size={12} /></a
-    >
+    <a href="https://thespacedevs.com/llapi" target="_blank" rel="noreferrer">
+      Visit the data provider <Icon name="external" size={12} />
+    </a>
   </div>
 {/await}
 

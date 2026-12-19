@@ -8,22 +8,22 @@
 <section class="closing" aria-labelledby="closing-title">
   <div class="mark" data-reveal use:reveal aria-hidden="true">
     <svg viewBox="0 -5 32 32" fill="currentColor">
-      <mask id="closing-limb"
-        ><circle cx="16" cy="46" r="28" fill="#fff" /><circle
+      <mask id="closing-limb">
+        <circle cx="16" cy="46" r="28" fill="#fff" /><circle
           cx="16"
           cy="334.7"
           r="312.7"
           fill="#000"
-        /></mask
-      >
+        />
+      </mask>
       <clipPath id="closing-sky"><rect x="-8" y="-12" width="48" height="31" /></clipPath>
       <rect y="17" width="32" height="9" mask="url(#closing-limb)" />
-      <g clip-path="url(#closing-sky)"
-        ><path
+      <g clip-path="url(#closing-sky)">
+        <path
           class="star"
           d="M16 0c.7 5 2.2 6.5 7.2 7.2-5 .7-6.5 2.2-7.2 7.2-.7-5-2.2-6.5-7.2-7.2C13.8 6.5 15.3 5 16 0Z"
-        /></g
-      >
+        />
+      </g>
     </svg>
   </div>
   <div class="copy container" data-reveal use:reveal style:--d="200ms">
@@ -45,8 +45,10 @@
       <a
         href="https://github.com/dyascj/stargazer/blob/master/THIRD_PARTY_NOTICES.md"
         target="_blank"
-        rel="noreferrer">Credits</a
+        rel="noreferrer"
       >
+        Credits
+      </a>
     </nav>
   </div>
   <div class="fine">
@@ -62,8 +64,10 @@
       <a
         href="https://github.com/dyascj/stargazer/blob/master/LICENSE"
         target="_blank"
-        rel="noreferrer">MIT License</a
-      >.
+        rel="noreferrer"
+      >
+        MIT License
+      </a>.
     </p>
   </div>
 </footer>

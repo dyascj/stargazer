@@ -78,8 +78,10 @@
             <text
               x={body.flip ? 6 : 9}
               y={body.flip ? 18 : 4}
-              text-anchor={body.flip ? 'end' : 'start'}>{body.name}</text
+              text-anchor={body.flip ? 'end' : 'start'}
             >
+              {body.name}
+            </text>
           {/if}
         </g>
       {/each}

@@ -74,12 +74,14 @@
     onclick={togglePause}
     aria-label={$simRate === 0 ? 'Play' : 'Pause'}
     data-tip={$simRate === 0 ? 'Play' : 'Pause'}
-    data-tip-side="top"><Icon name={$simRate === 0 ? 'play' : 'pause'} size={18} /></button
+    data-tip-side="top"
   >
+    <Icon name={$simRate === 0 ? 'play' : 'pause'} size={18} />
+  </button>
   <button class="readout" type="button" popovertarget="time-sheet">
-    <span class="when tabular"
-      ><span class="date">{date}</span><span class="clock">{clock} UTC</span></span
-    >
+    <span class="when tabular">
+      <span class="date">{date}</span><span class="clock">{clock} UTC</span>
+    </span>
     {#if !$isLive}<span class="rate tabular">{rateLabel}</span>{/if}
   </button>
   <button

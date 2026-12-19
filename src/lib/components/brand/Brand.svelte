@@ -6,14 +6,14 @@
 
 <span class="brand" style:--size="{size}px">
   <svg viewBox="0 -5 32 32" fill="currentColor" aria-hidden="true">
-    <mask id="limb-{id}"
-      ><circle cx="16" cy="46" r="28" fill="#fff" /><circle
+    <mask id="limb-{id}">
+      <circle cx="16" cy="46" r="28" fill="#fff" /><circle
         cx="16"
         cy="334.7"
         r="312.7"
         fill="#000"
-      /></mask
-    >
+      />
+    </mask>
     <rect y="17" width="32" height="9" mask="url(#limb-{id})" />
     <path
       d="M16 0c.7 5 2.2 6.5 7.2 7.2-5 .7-6.5 2.2-7.2 7.2-.7-5-2.2-6.5-7.2-7.2C13.8 6.5 15.3 5 16 0Z"
