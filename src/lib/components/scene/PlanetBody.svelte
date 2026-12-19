@@ -17,14 +17,18 @@
     type Texture
   } from 'three';
   import type { Snippet } from 'svelte';
-  import { KM_TO_SCENE } from '$lib/scene-config';
-  import { getById } from '$lib/registry/registry';
-  import { isPlanetBody, type PlanetBodyMetadata, type TrackedObject } from '$lib/registry/types';
-  import { brightLighting } from '$stores/ui';
-  import { simTime } from '$stores/simTime';
-  import { getEarthRotationRadians } from '$utils/earth';
-  import { poleQuaternion } from '$utils/pole';
-  import { iauRotationRad, tidalLockQuaternion } from '$utils/rotation';
+  import { KM_TO_SCENE } from '#lib/scene-config.ts';
+  import { getById } from '#lib/registry/registry.ts';
+  import {
+    isPlanetBody,
+    type PlanetBodyMetadata,
+    type TrackedObject
+  } from '#lib/registry/types.ts';
+  import { brightLighting } from '#lib/stores/ui.ts';
+  import { simTime } from '#lib/stores/simTime.ts';
+  import { getEarthRotationRadians } from '#lib/utils/earth.ts';
+  import { poleQuaternion } from '#lib/utils/pole.ts';
+  import { iauRotationRad, tidalLockQuaternion } from '#lib/utils/rotation.ts';
   import { indexOf, positions, valid } from './bodyState';
   import { lens } from './overlay';
   import {

@@ -1,7 +1,7 @@
 <script lang="ts">
   import { onMount } from 'svelte';
   import { prefersReducedMotion } from 'svelte/motion';
-  import { formatNumber } from '$utils/format';
+  import { formatNumber } from '#lib/utils/format.ts';
 
   /** Ticks up from zero the first time it scrolls into view. Renders the final value on the server. */
   let { value, duration = 1400 }: { value: number; duration?: number } = $props();

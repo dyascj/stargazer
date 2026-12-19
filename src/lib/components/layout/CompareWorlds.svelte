@@ -1,11 +1,11 @@
 <script lang="ts">
-  import { TRACKED_OBJECTS, getById } from '$lib/registry/registry';
-  import { isPlanetBody } from '$lib/registry/types';
-  import { compareOpen, selectBody } from '$stores/ui';
-  import { selection } from '$stores/selection';
-  import Icon from '$components/ui/Icon.svelte';
-  import { glyphColor } from '$components/ui/BodyGlyph.svelte';
-  import { formatNumber } from '$utils/format';
+  import { TRACKED_OBJECTS, getById } from '#lib/registry/registry.ts';
+  import { isPlanetBody } from '#lib/registry/types.ts';
+  import { compareOpen, selectBody } from '#lib/stores/ui.ts';
+  import { selection } from '#lib/stores/selection.ts';
+  import Icon from '#lib/components/ui/Icon.svelte';
+  import { glyphColor } from '#lib/components/ui/BodyGlyph.svelte';
+  import { formatNumber } from '#lib/utils/format.ts';
 
   const worlds = TRACKED_OBJECTS.filter(isPlanetBody);
   let dialog: HTMLDialogElement;

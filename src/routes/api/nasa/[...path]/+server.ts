@@ -1,5 +1,5 @@
 import { error } from '@sveltejs/kit';
-import { fetchNasa } from '$lib/server/nasa';
+import { fetchNasa } from '#lib/server/nasa.ts';
 import type { RequestHandler } from './$types';
 
 /**

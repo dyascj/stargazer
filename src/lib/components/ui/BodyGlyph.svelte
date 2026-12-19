@@ -1,5 +1,5 @@
 <script lang="ts" module>
-  import type { TrackedObject } from '$lib/registry/types';
+  import type { TrackedObject } from '#lib/registry/types.ts';
 
   // Textured worlds have no flat color in the registry; these are their average albedo tones.
   const TONES: Record<string, string> = {

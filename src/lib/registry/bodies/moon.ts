@@ -1,5 +1,5 @@
-import { KM_TO_SCENE, MOON_RADIUS_KM } from '$lib/scene-config';
-import { getMoonInertialOffset } from '$utils/moon';
+import { KM_TO_SCENE, MOON_RADIUS_KM } from '#lib/scene-config.ts';
+import { getMoonInertialOffset } from '#lib/utils/moon.ts';
 import type { TrackedObject } from '../types';
 
 /**

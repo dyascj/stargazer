@@ -1,5 +1,5 @@
 import { writable } from 'svelte/store';
-import { AU_TO_SCENE } from '$lib/scene-config';
+import { AU_TO_SCENE } from '#lib/scene-config.ts';
 
 /** The view-mode id for the Sun-centered overview. */
 export const SOLAR_SYSTEM_VIEW = 'solarSystem';

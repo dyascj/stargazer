@@ -1,4 +1,4 @@
-import { computeMoonOffset, type MoonOrbitalElements } from '$utils/moons';
+import { computeMoonOffset, type MoonOrbitalElements } from '#lib/utils/moons.ts';
 import type { ObjectType, TrackedObject } from '../types';
 
 /**

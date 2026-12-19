@@ -1,9 +1,15 @@
 <script lang="ts">
   import { get } from 'svelte/store';
-  import { selection, SOLAR_SYSTEM_VIEW } from '$stores/selection';
-  import { togglePause, stepSimRate, resyncSimTimeToNow } from '$stores/simTime';
-  import { TRACKED_OBJECTS, getById } from '$lib/registry/registry';
-  import { closeInfoPanel, infoPanelOpen, immersive, selectBody, cameraCommand } from '$stores/ui';
+  import { selection, SOLAR_SYSTEM_VIEW } from '#lib/stores/selection.ts';
+  import { togglePause, stepSimRate, resyncSimTimeToNow } from '#lib/stores/simTime.ts';
+  import { TRACKED_OBJECTS, getById } from '#lib/registry/registry.ts';
+  import {
+    closeInfoPanel,
+    infoPanelOpen,
+    immersive,
+    selectBody,
+    cameraCommand
+  } from '#lib/stores/ui.ts';
 
   const planetIds = TRACKED_OBJECTS.filter((body) => body.type === 'planet').map((body) => body.id);
 

@@ -1,7 +1,7 @@
 <script lang="ts">
   import { onDestroy, tick } from 'svelte';
-  import { selection, SOLAR_SYSTEM_VIEW } from '$stores/selection';
-  import { displayTime, isLive, simRate } from '$stores/simTime';
+  import { selection, SOLAR_SYSTEM_VIEW } from '#lib/stores/selection.ts';
+  import { displayTime, isLive, simRate } from '#lib/stores/simTime.ts';
   import {
     immersive,
     showOrbits,
@@ -11,8 +11,8 @@
     showStarLabels,
     showTrails,
     brightLighting
-  } from '$stores/ui';
-  import Icon from '$components/ui/Icon.svelte';
+  } from '#lib/stores/ui.ts';
+  import Icon from '#lib/components/ui/Icon.svelte';
 
   const layers = $derived([
     { store: showOrbits, on: $showOrbits, label: 'Orbits' },

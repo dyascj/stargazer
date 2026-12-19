@@ -9,8 +9,8 @@
     Vector3,
     type Mesh
   } from 'three';
-  import { AU_TO_SCENE } from '$lib/scene-config';
-  import type { TrackedObject } from '$lib/registry/types';
+  import { AU_TO_SCENE } from '#lib/scene-config.ts';
+  import type { TrackedObject } from '#lib/registry/types.ts';
   import { indexOf, positions, valid } from './bodyState';
 
   /**

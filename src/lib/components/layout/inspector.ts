@@ -1,10 +1,10 @@
 import { Vector3 } from 'three';
-import { getById, getWorldPosition } from '$lib/registry/registry';
-import { isPlanetBody, isStar, type TrackedObject } from '$lib/registry/types';
-import type { SatelliteState } from '$stores/satelliteFactory';
-import type { LunarState } from '$utils/moon';
-import { AU_KM, AU_TO_SCENE } from '$lib/scene-config';
-import { formatNumber } from '$utils/format';
+import { getById, getWorldPosition } from '#lib/registry/registry.ts';
+import { isPlanetBody, isStar, type TrackedObject } from '#lib/registry/types.ts';
+import type { SatelliteState } from '#lib/stores/satelliteFactory.ts';
+import type { LunarState } from '#lib/utils/moon.ts';
+import { AU_KM, AU_TO_SCENE } from '#lib/scene-config.ts';
+import { formatNumber } from '#lib/utils/format.ts';
 
 export interface Stat {
   label: string;

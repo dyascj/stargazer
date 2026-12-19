@@ -1,6 +1,6 @@
 <script lang="ts">
   import { onMount } from 'svelte';
-  import { formatNumber } from '$utils/format';
+  import { formatNumber } from '#lib/utils/format.ts';
   import { reveal } from './motion';
 
   let {

@@ -1,5 +1,5 @@
-import { KM_TO_SCENE } from '$lib/scene-config';
-import { computeMoonOffset, type MoonOrbitalElements } from '$utils/moons';
+import { KM_TO_SCENE } from '#lib/scene-config.ts';
+import { computeMoonOffset, type MoonOrbitalElements } from '#lib/utils/moons.ts';
 import type { TrackedObject } from '../types';
 
 /**

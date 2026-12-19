@@ -1,8 +1,8 @@
 <script lang="ts">
   import { onMount } from 'svelte';
-  import { selection } from '$stores/selection';
-  import { introComplete } from '$stores/scene';
-  import { selectBody } from '$stores/ui';
+  import { selection } from '#lib/stores/selection.ts';
+  import { introComplete } from '#lib/stores/scene.ts';
+  import { selectBody } from '#lib/stores/ui.ts';
   import { BODIES, BODY_COUNT } from './bodyState';
   import { hooks, LABEL_HEIGHT, labelShown, labelWidth, labelX, labelY } from './overlay';
 

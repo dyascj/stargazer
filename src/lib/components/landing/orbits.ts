@@ -3,7 +3,7 @@ import {
   orbitPointAU,
   planetEclipticAU,
   type OrbitalElementsWithRates
-} from '$utils/helio';
+} from '#lib/utils/helio.ts';
 
 /**
  * Top-down (ecliptic plane) planet geometry for the landing diagrams: the

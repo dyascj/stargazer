@@ -1,5 +1,5 @@
 <script lang="ts">
-  import type { OrbitalElementsWithRates } from '$utils/helio';
+  import type { OrbitalElementsWithRates } from '#lib/utils/helio.ts';
   import { orbitPath, planetXY } from './orbits';
 
   type Planet = { id: string; name: string; elements: OrbitalElementsWithRates };

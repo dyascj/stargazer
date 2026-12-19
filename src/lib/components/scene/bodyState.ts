@@ -1,7 +1,7 @@
 import { Vector3 } from 'three';
-import { TRACKED_OBJECTS } from '$lib/registry/registry';
-import type { TrackedObject } from '$lib/registry/types';
-import { bodyRadius } from '$utils/bodyMetrics';
+import { TRACKED_OBJECTS } from '#lib/registry/registry.ts';
+import type { TrackedObject } from '#lib/registry/types.ts';
+import { bodyRadius } from '#lib/utils/bodyMetrics.ts';
 
 /**
  * World positions of every tracked body for the current frame, computed once

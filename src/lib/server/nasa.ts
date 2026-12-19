@@ -1,5 +1,5 @@
 import { error } from '@sveltejs/kit';
-import { env } from '$env/dynamic/private';
+import { NASA_API_KEY } from '$app/env/private';
 
 const NASA_BASE = 'https://api.nasa.gov';
 
@@ -12,7 +12,7 @@ const NASA_BASE = 'https://api.nasa.gov';
  */
 export async function fetchNasa(path: string, search: URLSearchParams): Promise<Response> {
   if (!['planetary/apod', 'neo/rest/v1/feed'].includes(path)) error(404, 'Unknown NASA endpoint');
-  const apiKey = env.NASA_API_KEY ?? 'DEMO_KEY';
+  const apiKey = NASA_API_KEY ?? 'DEMO_KEY';
 
   // Strip any caller-provided api_key and replace with ours
   search.delete('api_key');

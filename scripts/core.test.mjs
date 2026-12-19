@@ -10,7 +10,16 @@ import { replaceBody, replaceNumber, parseResult } from './refresh-ephemeris.mjs
 const server = await createServer({
   server: { middlewareMode: true, hmr: false },
   appType: 'custom',
-  logLevel: 'error'
+  logLevel: 'error',
+  // Endpoints read bindings from cloudflare:workers. Tests set them on this stub.
+  plugins: [
+    {
+      name: 'stub-cloudflare-workers',
+      enforce: 'pre',
+      resolveId: (id) => (id === 'cloudflare:workers' ? '\0cloudflare-workers' : undefined),
+      load: (id) => (id === '\0cloudflare-workers' ? 'export const env = {};' : undefined)
+    }
+  ]
 });
 after(() => server.close());
 const load = (path) => server.ssrLoadModule(`/src/lib/${path}.ts`);
@@ -379,20 +388,17 @@ test('Launch schedule normalizes records and the endpoint serves the KV copy', a
   assert.equal(launches[1].site, undefined);
 
   const endpoint = await server.ssrLoadModule('/src/routes/api/launches/+server.ts');
+  const { env } = await server.ssrLoadModule('cloudflare:workers');
   const headers = {};
   const setHeaders = (values) => Object.assign(headers, values);
-  const kv = (value) => ({
-    platform: {
-      env: {
-        FEEDS: {
-          // KV stores JSON, so undefined fields come back missing.
-          get: async (key, type) =>
-            key === 'schedule' && type === 'json' ? JSON.parse(JSON.stringify(value)) : null
-        }
-      }
-    },
-    setHeaders
-  });
+  const kv = (value) => {
+    env.FEEDS = {
+      // KV stores JSON, so undefined fields come back missing.
+      get: async (key, type) =>
+        key === 'schedule' && type === 'json' ? JSON.parse(JSON.stringify(value)) : null
+    };
+    return { setHeaders };
+  };
   await assert.rejects(endpoint.GET(kv(null)), (error) => error.status === 503);
   await assert.rejects(
     endpoint.GET(kv({ ...fetched, fetchedAt: Date.now() - 2 * 86400000 })),

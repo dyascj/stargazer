@@ -1,14 +1,14 @@
 <script lang="ts">
-  import Nav from '$components/landing/Nav.svelte';
-  import Hero from '$components/landing/Hero.svelte';
-  import ChapterScale from '$components/landing/ChapterScale.svelte';
-  import Stats from '$components/landing/Stats.svelte';
-  import ChapterWorlds from '$components/landing/ChapterWorlds.svelte';
-  import ChapterOverhead from '$components/landing/ChapterOverhead.svelte';
-  import ChapterMissions from '$components/landing/ChapterMissions.svelte';
-  import ChapterTime from '$components/landing/ChapterTime.svelte';
-  import Sources from '$components/landing/Sources.svelte';
-  import Closing from '$components/landing/Closing.svelte';
+  import Nav from '#lib/components/landing/Nav.svelte';
+  import Hero from '#lib/components/landing/Hero.svelte';
+  import ChapterScale from '#lib/components/landing/ChapterScale.svelte';
+  import Stats from '#lib/components/landing/Stats.svelte';
+  import ChapterWorlds from '#lib/components/landing/ChapterWorlds.svelte';
+  import ChapterOverhead from '#lib/components/landing/ChapterOverhead.svelte';
+  import ChapterMissions from '#lib/components/landing/ChapterMissions.svelte';
+  import ChapterTime from '#lib/components/landing/ChapterTime.svelte';
+  import Sources from '#lib/components/landing/Sources.svelte';
+  import Closing from '#lib/components/landing/Closing.svelte';
 
   let { data } = $props();
 

@@ -1,4 +1,4 @@
-import { SUN_RADIUS_KM } from '$lib/scene-config';
+import { SUN_RADIUS_KM } from '#lib/scene-config.ts';
 import type { TrackedObject } from '../types';
 
 /**

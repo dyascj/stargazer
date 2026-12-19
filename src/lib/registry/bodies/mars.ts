@@ -1,6 +1,6 @@
-import { KM_TO_SCENE, MARS_RADIUS_KM } from '$lib/scene-config';
-import { getPlanetScenePosition } from '$utils/helio';
-import { equatorialToScene } from '$utils/frames';
+import { KM_TO_SCENE, MARS_RADIUS_KM } from '#lib/scene-config.ts';
+import { getPlanetScenePosition } from '#lib/utils/helio.ts';
+import { equatorialToScene } from '#lib/utils/frames.ts';
 import type { TrackedObject } from '../types';
 
 /**

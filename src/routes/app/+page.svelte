@@ -1,36 +1,42 @@
 <script lang="ts">
   import { flushSync, onMount } from 'svelte';
   import { MediaQuery } from 'svelte/reactivity';
-  import Brand from '$components/brand/Brand.svelte';
-  import Scene from '$components/scene/Scene.svelte';
-  import HoverTooltip from '$components/layout/HoverTooltip.svelte';
-  import Breadcrumbs from '$components/layout/Breadcrumbs.svelte';
-  import CompareWorlds from '$components/layout/CompareWorlds.svelte';
-  import InspectorPanel from '$components/layout/InspectorPanel.svelte';
-  import KeyboardNav from '$components/layout/KeyboardNav.svelte';
-  import SearchDialog from '$components/layout/SearchDialog.svelte';
-  import SettingsMenu from '$components/layout/SettingsMenu.svelte';
-  import TimeControl from '$components/layout/TimeControl.svelte';
-  import Icon from '$components/ui/Icon.svelte';
-  import Segmented from '$components/ui/Segmented.svelte';
-  import { iss } from '$stores/iss';
-  import { tiangong } from '$stores/tiangong';
+  import Brand from '#lib/components/brand/Brand.svelte';
+  import Scene from '#lib/components/scene/Scene.svelte';
+  import HoverTooltip from '#lib/components/layout/HoverTooltip.svelte';
+  import Breadcrumbs from '#lib/components/layout/Breadcrumbs.svelte';
+  import CompareWorlds from '#lib/components/layout/CompareWorlds.svelte';
+  import InspectorPanel from '#lib/components/layout/InspectorPanel.svelte';
+  import KeyboardNav from '#lib/components/layout/KeyboardNav.svelte';
+  import SearchDialog from '#lib/components/layout/SearchDialog.svelte';
+  import SettingsMenu from '#lib/components/layout/SettingsMenu.svelte';
+  import TimeControl from '#lib/components/layout/TimeControl.svelte';
+  import Icon from '#lib/components/ui/Icon.svelte';
+  import Segmented from '#lib/components/ui/Segmented.svelte';
+  import { iss } from '#lib/stores/iss.ts';
+  import { tiangong } from '#lib/stores/tiangong.ts';
   import {
     startAllCuratedSatellites,
     stopAllCuratedSatellites
-  } from '$lib/registry/bodies/satellites';
-  import { closeInfoPanel, infoPanelOpen, paletteOpen, immersive, selectBody } from '$stores/ui';
+  } from '#lib/registry/bodies/satellites.ts';
+  import {
+    closeInfoPanel,
+    infoPanelOpen,
+    paletteOpen,
+    immersive,
+    selectBody
+  } from '#lib/stores/ui.ts';
   import {
     selection,
     SOLAR_SYSTEM_VIEW,
     overviewDistance,
     OVERVIEW_INNER,
     OVERVIEW_ALL
-  } from '$stores/selection';
-  import { introComplete, sceneReady, viewInset } from '$stores/scene';
+  } from '#lib/stores/selection.ts';
+  import { introComplete, sceneReady, viewInset } from '#lib/stores/scene.ts';
   import { fade } from 'svelte/transition';
-  import { getById } from '$lib/registry/registry';
-  import { setSimTime, setSimRate, RATE_STEPS } from '$stores/simTime';
+  import { getById } from '#lib/registry/registry.ts';
+  import { setSimTime, setSimRate, RATE_STEPS } from '#lib/stores/simTime.ts';
 
   const compact = new MediaQuery('(max-width: 639px)');
   let sheetOffset = $state(0);

@@ -1,8 +1,8 @@
 <script lang="ts">
   import { Canvas } from '@threlte/core';
   import { ACESFilmicToneMapping, WebGLRenderer } from 'three';
-  import { showLabels } from '$stores/ui';
-  import { sceneReady } from '$stores/scene';
+  import { showLabels } from '#lib/stores/ui.ts';
+  import { sceneReady } from '#lib/stores/scene.ts';
   import World from './World.svelte';
   import BodyLabels from './BodyLabels.svelte';
 

@@ -2,10 +2,10 @@
   import { T, useTask, useThrelte } from '@threlte/core';
   import { DirectionalLight, Matrix4, Vector3, type Group } from 'three';
   import { onMount } from 'svelte';
-  import { EARTH_RADIUS, KM_TO_SCENE } from '$lib/scene-config';
-  import { iss } from '$stores/iss';
-  import { simTime } from '$stores/simTime';
-  import { ecfKmToEarthLocal } from '$utils/earth';
+  import { EARTH_RADIUS, KM_TO_SCENE } from '#lib/scene-config.ts';
+  import { iss } from '#lib/stores/iss.ts';
+  import { simTime } from '#lib/stores/simTime.ts';
+  import { ecfKmToEarthLocal } from '#lib/utils/earth.ts';
   import { positionOf } from './bodyState';
 
   /**

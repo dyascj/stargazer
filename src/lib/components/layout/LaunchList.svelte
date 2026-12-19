@@ -1,5 +1,5 @@
 <script lang="ts" module>
-  import { loadSchedule } from '$lib/launches';
+  import { loadSchedule } from '#lib/launches.ts';
   // One schedule per session.
   let request: ReturnType<typeof loadSchedule> | null = null;
   function schedule() {
@@ -12,10 +12,10 @@
 </script>
 
 <script lang="ts">
-  import type { Launch } from '$lib/launches';
-  import { activeLaunch, showLaunch } from '$stores/ui';
-  import Icon from '$components/ui/Icon.svelte';
-  import { setMorphOrigin } from '$components/ui/morph';
+  import type { Launch } from '#lib/launches.ts';
+  import { activeLaunch, showLaunch } from '#lib/stores/ui.ts';
+  import Icon from '#lib/components/ui/Icon.svelte';
+  import { setMorphOrigin } from '#lib/components/ui/morph.ts';
 
   /** Called after a launch is chosen, so the dialog around the list can close. */
   let { onselect }: { onselect?: () => void } = $props();

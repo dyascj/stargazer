@@ -1,8 +1,8 @@
 <script lang="ts">
-  import type { OrbitalElementsWithRates } from '$utils/helio';
+  import type { OrbitalElementsWithRates } from '#lib/utils/helio.ts';
   import { formatLightTime } from './orbits';
   import { inView, reveal, tilt } from './motion';
-  import { loadSchedule, type Launch } from '$lib/launches';
+  import { loadSchedule, type Launch } from '#lib/launches.ts';
 
   type Craft = { id: string; name: string; subtitle: string; au: number };
   let {

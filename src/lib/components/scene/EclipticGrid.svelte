@@ -1,7 +1,7 @@
 <script lang="ts">
   import { T } from '@threlte/core';
   import { DoubleSide, ShaderMaterial } from 'three';
-  import { AU_TO_SCENE, SUN_RADIUS } from '$lib/scene-config';
+  import { AU_TO_SCENE, SUN_RADIUS } from '#lib/scene-config.ts';
 
   /**
    * Faint reference disc in the J2000 ecliptic plane: circles every AU out to

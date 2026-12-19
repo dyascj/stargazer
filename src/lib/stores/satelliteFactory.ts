@@ -1,11 +1,11 @@
 import { get, readable, writable, type Readable, type Writable } from 'svelte/store';
-import { browser } from '$app/environment';
+import { browser } from '$app/env';
 import * as satellite from 'satellite.js';
-import { EARTH_RADIUS_KM } from '$lib/scene-config';
-import { getSunElevationAt } from '$utils/solar';
-import { parseTle, type TleData } from '$utils/tle';
+import { EARTH_RADIUS_KM } from '#lib/scene-config.ts';
+import { getSunElevationAt } from '#lib/utils/solar.ts';
+import { parseTle, type TleData } from '#lib/utils/tle.ts';
 import { simTime } from './simTime';
-export type { TleData } from '$utils/tle';
+export type { TleData } from '#lib/utils/tle.ts';
 
 export interface SatelliteState {
   catalogId: number;

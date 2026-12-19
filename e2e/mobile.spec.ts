@@ -94,7 +94,11 @@ test.describe('phone bottom sheet', () => {
     expect(style).toEqual({ overflow: 'auto', touch: 'pan-x', scrollable: true });
 
     if (browserName === 'chromium') {
-      // A real finger swipe scrolls the row and leaves the sheet where it was.
+      // A real finger swipe scrolls the row and leaves the sheet where it was. Measure once the
+      // sheet has finished rising to half height, not partway through its 420ms slide.
+      await sheet.evaluate((element) =>
+        Promise.all(element.getAnimations().map((animation) => animation.finished))
+      );
       const top = (await sheet.boundingBox())!.y;
       await page.evaluate(() => {
         const moves: boolean[] = [];

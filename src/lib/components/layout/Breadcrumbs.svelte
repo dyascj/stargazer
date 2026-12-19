@@ -1,8 +1,8 @@
 <script lang="ts">
-  import { selection, SOLAR_SYSTEM_VIEW } from '$stores/selection';
-  import { getAncestors } from '$lib/registry/registry';
-  import { infoPanelOpen, openInfoPanel, selectBody } from '$stores/ui';
-  import Icon from '$components/ui/Icon.svelte';
+  import { selection, SOLAR_SYSTEM_VIEW } from '#lib/stores/selection.ts';
+  import { getAncestors } from '#lib/registry/registry.ts';
+  import { infoPanelOpen, openInfoPanel, selectBody } from '#lib/stores/ui.ts';
+  import Icon from '#lib/components/ui/Icon.svelte';
 
   const overview = $derived(!$selection || $selection === SOLAR_SYSTEM_VIEW);
   // The Sun is the root of the registry, but "Solar system" already stands for it.

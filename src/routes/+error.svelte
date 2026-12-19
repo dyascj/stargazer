@@ -1,7 +1,7 @@
 <script lang="ts">
   import { page } from '$app/state';
-  import Brand from '$components/brand/Brand.svelte';
-  import BlurText from '$components/ui/BlurText.svelte';
+  import Brand from '#lib/components/brand/Brand.svelte';
+  import BlurText from '#lib/components/ui/BlurText.svelte';
 
   const missing = $derived(page.status === 404);
 </script>

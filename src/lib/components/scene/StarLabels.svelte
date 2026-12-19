@@ -2,7 +2,7 @@
   import { T, useTask, useThrelte } from '@threlte/core';
   import { HTML } from '@threlte/extras';
   import type { Group } from 'three';
-  import { equatorialToScene } from '$utils/frames';
+  import { equatorialToScene } from '#lib/utils/frames.ts';
 
   /**
    * Bright reference stars at their J2000 positions (Hipparcos, rounded). They

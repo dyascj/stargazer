@@ -2,8 +2,8 @@ import {
   createTleBackedStore,
   createTleStore,
   type SatelliteStore
-} from '$stores/satelliteFactory';
-import { ecfKmToInertialOffset } from '$utils/earth';
+} from '#lib/stores/satelliteFactory.ts';
+import { ecfKmToInertialOffset } from '#lib/utils/earth.ts';
 import type { TrackedObject } from '../types';
 
 /**
